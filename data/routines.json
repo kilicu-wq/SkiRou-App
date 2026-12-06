@@ -1,6 +1,6 @@
 {
-  "stand": "2026-11-19",
-  "version": 4,
+  "stand": "2026-12-06",
+  "version": 5,
   "info": "JSON kennt keine Kommentare, daher hier als Datenfelder dokumentiert: 'ersatz' ist die priorisierte Ersatzliste pro aktivem Produkt (Reihenfolge = Priorität), 'ersatzHinweise' sind Freitext-Hinweise zu Ersatzprodukten, 'hinweise' sind allgemeine Regeln/Hinweise zur Routine, 'reserveStock' sind ungeoeffnete Reserveprodukte ausserhalb der Rotation, 'ausgeschlossen' sind Produkte, die bewusst nicht in der Routine verwendet werden (inkl. leerer/nicht mehr vorhandener). Regel fuer die Verknuepfung mit dem Inventar-Sheet: bei doppelten Produktnamen gilt die Zeile mit Status 'Geoeffnet' als das genutzte Produkt, die Ungeoeffnet-Zeile ist Reserve.",
   "sets": {
     "Standard": {
@@ -28,7 +28,7 @@
           "morgen": [
             { "step": "Reinigung", "product": "Hydrating Glycerin Body Cleanser", "note": "optional" },
             { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner" },
-            { "step": "Serum", "product": "Green Tomato NMN Pore-Tightening Ampoule Set", "note": "Nachfolger der leeren 5%-SAP-Ampulle, gleiche Produktlinie" },
+            { "step": "Serum", "product": "Green Tomato NMN Pore-Tightening Ampoule Set" },
             { "step": "Serum", "product": "Pure Glycerin Face Serum (Oversized Edition)" },
             { "step": "SPF", "product": "UV Aqua Rich Watery Hold Cream SPF50+" }
           ],
@@ -37,10 +37,10 @@
             { "step": "Reinigung", "product": "Hydrating Glycerin Body Cleanser" },
             { "step": "Peeling", "product": "Lactic Acid 10% + HA" },
             { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner" },
+            { "step": "Essenz", "product": "Glazing Milk Essence", "note": "Ceramide stärken die Hautbarriere nach dem Peeling" },
             { "step": "Serum", "product": "Pure Glycerin Face Serum (Oversized Edition)" },
-            { "step": "Serum", "product": "Ceramide Treatment (Ceramide 3%, Ectoine 1%, Cica 1%)" },
             { "step": "Feuchtigkeitscreme", "product": "Proteo-Repair Cream" },
-            { "step": "Feuchtigkeitscreme", "product": "Cicaplast Baume B5+", "note": "zusätzlich trockene Stellen (Wangen/Kinn): dünne Schicht als Abschluss, Winterpflege nach dem Peeling" }
+            { "step": "Feuchtigkeitscreme", "product": "Cicaplast Baume B5+", "note": "zusätzlich trockene Stellen (Wangen/Kinn): dünne Schicht als Abschluss" }
           ]
         },
         "Mi": {
@@ -55,9 +55,9 @@
             { "step": "Reinigung", "product": "Oil-Based Cleanser" },
             { "step": "Reinigung", "product": "Hydrating Glycerin Body Cleanser" },
             { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner" },
-            { "step": "Essenz", "product": "Glazing Milk Essence", "note": "neu, Nachfolger der leeren Green Tea Ceramide Milk" },
-            { "step": "Serum", "product": "Copper Peptide 3% + Peptide 13% Serum", "note": "neu. Tipp: bei akuten Unreinheiten stattdessen \"Zinc Teca Blemish Serum\"" },
-            { "step": "Feuchtigkeitscreme", "product": "Cicaplast Gel B5", "note": "T-Zone, ersetzt die leere Zitcalm" },
+            { "step": "Essenz", "product": "Glazing Milk Essence" },
+            { "step": "Serum", "product": "Copper Peptide 3% + Peptide 13% Serum", "note": "Tipp: bei akuten Unreinheiten stattdessen \"Zinc Teca Blemish Serum\"" },
+            { "step": "Feuchtigkeitscreme", "product": "Cicaplast Gel B5", "note": "T-Zone" },
             { "step": "Feuchtigkeitscreme", "product": "Proteo-Repair Cream", "note": "Wangen/Kinn" }
           ]
         },
@@ -65,7 +65,7 @@
           "morgen": [
             { "step": "Reinigung", "product": "Hydrating Glycerin Body Cleanser", "note": "optional" },
             { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner" },
-            { "step": "Serum", "product": "Green Tomato NMN Pore-Tightening Ampoule Set", "note": "Nachfolger der leeren 5%-SAP-Ampulle, gleiche Produktlinie" },
+            { "step": "Serum", "product": "Green Tomato NMN Pore-Tightening Ampoule Set" },
             { "step": "Serum", "product": "Pure Glycerin Face Serum (Oversized Edition)" },
             { "step": "SPF", "product": "UV Aqua Rich Watery Hold Cream SPF50+" }
           ],
@@ -91,7 +91,7 @@
             { "step": "Reinigung", "product": "Hydrating Glycerin Body Cleanser" },
             { "step": "Peeling", "product": "Lactic Acid 10% + HA" },
             { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner" },
-            { "step": "Serum", "product": "Pure Glycerin Face Serum (Oversized Edition)" },
+            { "step": "Essenz", "product": "Glazing Milk Essence", "note": "Ceramide für die Hautbarriere nach dem Peeling" },
             { "step": "Serum", "product": "Zinc Teca Blemish Serum" },
             { "step": "Feuchtigkeitscreme", "product": "Proteo-Repair Cream" },
             { "step": "Feuchtigkeitscreme", "product": "Cicaplast Baume B5+", "note": "zusätzlich trockene Stellen" }
@@ -101,7 +101,7 @@
           "morgen": [
             { "step": "Reinigung", "product": "Hydrating Glycerin Body Cleanser", "note": "optional" },
             { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner" },
-            { "step": "Serum", "product": "Green Tomato NMN Pore-Tightening Ampoule Set", "note": "Nachfolger der leeren 5%-SAP-Ampulle, gleiche Produktlinie" },
+            { "step": "Serum", "product": "Green Tomato NMN Pore-Tightening Ampoule Set" },
             { "step": "Serum", "product": "Pure Glycerin Face Serum (Oversized Edition)" },
             { "step": "SPF", "product": "UV Aqua Rich Watery Hold Cream SPF50+", "note": "Alternative: Weightless Sun Fluid SPF50+" }
           ],
@@ -126,10 +126,11 @@
           "abend": [
             { "step": "Reinigung", "product": "Oil-Based Cleanser" },
             { "step": "Reinigung", "product": "Hydrating Glycerin Body Cleanser" },
-            { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner", "note": "Tipp: Wenn die Haut nach einigen Wochen rau wirkt und nicht spannt, kann vor dem Toner optional ein drittes Peeling mit \"Lactic Acid 10% + HA\" ergänzt werden." },
-            { "step": "Serum", "product": "Ceramide Treatment (Ceramide 3%, Ectoine 1%, Cica 1%)", "note": "Tipp: Bei akuten Unreinheiten am Kinn stattdessen \"AZID (Azelainsäure 15%, Hafer 1%, Carnosin 1%)\" verwenden – nicht beides kombinieren, das rollt sich ab." },
+            { "step": "Toner", "product": "Madagascar Centella Probio-Cica Essence Toner", "note": "Tipp: Wenn die Haut nach einigen Wochen rau wirkt und nicht spannt, kann vor dem Toner optional ein drittes Peeling mit \"Lactic Acid 10% + HA\" ergänzt werden – an diesem Abend dann kein Urea Cica Repair+." },
+            { "step": "Essenz", "product": "Gluca Mune Essence (3D Humid Matrix)", "note": "Tipp: Bei akuten Unreinheiten am Kinn stattdessen \"AZID (Azelainsäure 15%, Hafer 1%, Carnosin 1%)\" verwenden, direkt nach dem Toner." },
+            { "step": "Serum", "product": "Pure Glycerin Face Serum (Oversized Edition)" },
             { "step": "Feuchtigkeitscreme", "product": "Proteo-Repair Cream" },
-            { "step": "Feuchtigkeitscreme", "product": "Cicaplast Baume B5+", "note": "zusätzlich trockene Stellen" }
+            { "step": "Feuchtigkeitscreme", "product": "Urea Cica Repair+", "note": "zusätzlich trockene Stellen" }
           ]
         }
       }
@@ -158,10 +159,10 @@
     ],
     "Madagascar Centella Probio-Cica Essence Toner": [
       { "product": "Black Rice Hyaluronic Toner", "note": "wässrig" },
-      { "product": "345 Relief Cream Mist", "note": "gleiche beruhigende Wirkstoffe" }
+      { "product": "345 Relief Cream Mist" }
     ],
     "Green Tomato NMN Pore-Tightening Ampoule Set": [
-      { "product": "Ascorbic C15 Vitamin C Serum", "note": "kein gleichwertiger Ersatz in Reserve -- bei Leer an diesen Morgen das Vitamin C Serum verwenden" }
+      { "product": "Ascorbic C15 Vitamin C Serum", "note": "kein gleichwertiger Ersatz -- bei Leer an diesen Morgen das Vitamin C Serum verwenden" }
     ],
     "Ascorbic C15 Vitamin C Serum": [
       { "product": "Ascorbic C15 Vitamin C Serum (Ersatz)" }
@@ -177,7 +178,7 @@
       { "product": "Aqua Squalane Moisturizing Cream (Wrinkle Lifting)" }
     ],
     "Urea Cica Repair+": [
-      { "product": "Panthenol Comfort", "note": "Mixa; im Sheet als Marke \"Mila\" eingetragen" }
+      { "product": "Panthenol Comfort", "note": "Mixa" }
     ],
     "Proteo-Repair Cream": [
       { "product": "Aqua Squalane Moisturizing Cream (Wrinkle Lifting)" }
@@ -216,16 +217,17 @@
     { "product": "PDRN Lifting Serum 18902", "grund": "Schwangerschaft/Stillzeit" },
     { "product": "PDRN Pink Peptide Serum", "grund": "Schwangerschaft/Stillzeit" },
     { "product": "PDRN Capsule Cream 100 (Elasticity & Balancing)", "grund": "Schwangerschaft/Stillzeit" },
-    { "product": "P18 Multi-Peptide Toner", "grund": "Schwangerschaft/Stillzeit", "note": "enthält 1% Rice PDRN / Sodium DNA, gleiche vorsorgliche Regel wie bei den anderen PDRN-Produkten" },
-    { "product": "Zero Pore Pad (AHA/BHA)", "grund": "Auf Wunsch aktuell kein BHA", "note": "bleibt ungeöffnet in Reserve" },
+    { "product": "P18 Multi-Peptide Toner", "grund": "Schwangerschaft/Stillzeit", "note": "enthält PDRN" },
+    { "product": "Zero Pore Pad (AHA/BHA)", "grund": "Auf Wunsch aktuell kein BHA" },
     { "product": "Well-Aging Body Oil", "grund": "Nicht fürs Gesicht" },
-    { "product": "UV Aqua Rich Watery Essence Sunscreen SPF50", "grund": "Vorerst nicht verwenden, bis die Inhaltsstoffe geprüft sind", "note": "die geprüfte Variante enthält Octinoxat, Alkohol und Parfum" },
+    { "product": "UV Aqua Rich Watery Essence Sunscreen SPF50", "grund": "Vorerst nicht verwenden", "note": "Inhaltsstoffe ungeprüft" },
     { "product": "No.4 Toner Hydrating Glow Mineral", "grund": "Leer bzw. nicht mehr im Inventar" },
     { "product": "Green Tea Ceramide Milk Barrier Essence", "grund": "Leer bzw. nicht mehr im Inventar" },
     { "product": "Green Tomato NMN Pore Lifting Ampoule (5% SAP)", "grund": "Leer bzw. nicht mehr im Inventar" },
     { "product": "Zitcalm Anti-Redness Calming Moisturizer", "grund": "Leer bzw. nicht mehr im Inventar" },
     { "product": "Niacinamide Glow Cream", "grund": "Leer bzw. nicht mehr im Inventar" },
     { "product": "O10 Liquid Hydration", "grund": "Leer bzw. nicht mehr im Inventar" },
+    { "product": "Ceramide Treatment (Ceramide 3%, Ectoine 1%, Cica 1%)", "grund": "Leer bzw. nicht mehr im Inventar" },
     { "product": "Vitamin C Glow Revealing Microdermabrasion", "grund": "Leer bzw. nicht mehr im Inventar" }
   ]
 }

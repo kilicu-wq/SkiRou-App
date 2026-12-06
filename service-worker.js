@@ -1,4 +1,4 @@
-var CACHE_NAME = "skirou-cache-v11";
+var CACHE_NAME = "skirou-cache-v12";
 var APP_SHELL = [
   "./",
   "./index.html",
